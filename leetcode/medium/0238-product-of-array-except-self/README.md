@@ -46,8 +46,8 @@ Output: [0,0,9,0,0]
 
 **Language:** Java  
 **Runtime:** 2 ms (beats 95.47%)  
-**Memory:** 71.9 MB (beats 7.44%)  
-**Submitted:** 2026-12-17T15:39:03.221Z  
+**Memory:** 72.1 MB (beats 7.44%)  
+**Submitted:** 2026-12-17T15:41:37.791Z  
 
 ```java
 class Solution {
@@ -55,9 +55,10 @@ class Solution {
         int n = nums.length;
         int[] res=new int[n];
        
-        res[0]=1;
-        for(int i=1;i<n;i++){
-            res[i]=res[i-1]*nums[i-1];
+        int pre =1;
+        for(int i=0;i<n;i++){
+            res[i]=pre;
+            pre*=nums[i];
         }
         int suf= 1;
         for(int i=n-1;i>=0;i--){
