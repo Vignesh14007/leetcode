@@ -45,34 +45,36 @@ Output: [0,0,9,0,0]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 95.47%)  
-**Memory:** 71.7 MB (beats 27.97%)  
-**Submitted:** 2026-12-17T15:42:16.506Z  
+**Runtime:** 2 ms (beats 95.57%)  
+**Memory:** 71.5 MB (beats 40.36%)  
+**Submitted:** 2026-12-20T18:32:12.292Z  
 
 ```java
+
 class Solution {
     public int[] productExceptSelf(int[] nums) {
-
         int n = nums.length;
         int[] res = new int[n];
 
-        int pre = 1;
+        res[0] = 1;
 
-        for(int i = 0; i < n; i++){
-            res[i] = pre;
-            pre *= nums[i];
+        // Prefix product
+        for (int i = 1; i < n; i++) {
+            res[i] = res[i - 1] * nums[i - 1];
         }
 
-        int suf = 1;
+        // Suffix product
+        int suffix = 1;
 
-        for(int i = n - 1; i >= 0; i--){
-            res[i] *= suf;
-            suf *= nums[i];
+        for (int i = n - 1; i >= 0; i--) {
+            res[i] *= suffix;
+            suffix *= nums[i];
         }
 
         return res;
     }
 }
+
 ```
 
 ---
