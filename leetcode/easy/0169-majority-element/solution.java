@@ -4,10 +4,10 @@ class Solution {
         // Arrays.sort(nums);
         // return nums[nums.length/2];
 
-         int x = 0, c = 0;
+        int x = 0, c = 0;
         for (int num : nums) {
             if (c == 0) x = num;
-            c += (num == x) ? 1 : -1;
+            c += (num == x) ? 1 : -  1   ;
         }
         return x;
     }
