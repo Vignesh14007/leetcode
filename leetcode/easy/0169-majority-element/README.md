@@ -45,15 +45,15 @@ Output: 2
 
 **Language:** Java  
 **Runtime:** 7 ms (beats 43.64%)  
-**Memory:** 63.1 MB (beats 12.01%)  
-**Submitted:** 2026-12-24T04:30:15.885Z  
+**Memory:** 62.7 MB (beats 36.34%)  
+**Submitted:** 2026-12-24T04:31:16.695Z  
 
 ```java
 class Solution {
     public int majorityElement(int[] nums) {
-        int n = nums.length;
+        // int n = nums.length;
         Arrays.sort(nums);
-        return nums[n/2];
+        return nums[nums.length/2];
     }
 }
 ```
