@@ -45,8 +45,8 @@ Output: 2
 
 **Language:** Java  
 **Runtime:** 2 ms (beats 95.71%)  
-**Memory:** 62.7 MB (beats 48.72%)  
-**Submitted:** 2026-12-24T04:37:01.692Z  
+**Memory:** 63.1 MB (beats 12.01%)  
+**Submitted:** 2026-12-24T04:53:34.691Z  
 
 ```java
 class Solution {
@@ -55,10 +55,10 @@ class Solution {
         // Arrays.sort(nums);
         // return nums[nums.length/2];
 
-         int x = 0, c = 0;
+        int x = 0, c = 0;
         for (int num : nums) {
             if (c == 0) x = num;
-            c += (num == x) ? 1 : -1;
+            c += (num == x) ? 1 : -  1   ;
         }
         return x;
     }
