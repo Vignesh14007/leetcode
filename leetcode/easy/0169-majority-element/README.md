@@ -44,16 +44,23 @@ Output: 2
 ## Solution
 
 **Language:** Java  
-**Runtime:** 7 ms (beats 43.64%)  
-**Memory:** 62.7 MB (beats 36.34%)  
-**Submitted:** 2026-12-24T04:31:16.695Z  
+**Runtime:** 2 ms (beats 95.71%)  
+**Memory:** 62.7 MB (beats 48.72%)  
+**Submitted:** 2026-12-24T04:37:01.692Z  
 
 ```java
 class Solution {
     public int majorityElement(int[] nums) {
-        // int n = nums.length;
-        Arrays.sort(nums);
-        return nums[nums.length/2];
+        int n = nums.length;
+        // Arrays.sort(nums);
+        // return nums[nums.length/2];
+
+         int x = 0, c = 0;
+        for (int num : nums) {
+            if (c == 0) x = num;
+            c += (num == x) ? 1 : -1;
+        }
+        return x;
     }
 }
 ```
