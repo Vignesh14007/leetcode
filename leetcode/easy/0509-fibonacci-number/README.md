@@ -54,23 +54,23 @@ Explanation: F(4) = F(3) + F(2) = 2 + 1 = 3.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 10 ms (beats 24.32%)  
-**Memory:** 41.3 MB (beats 82.32%)  
-**Submitted:** 2026-12-26T03:37:57.131Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 41.4 MB (beats 68.48%)  
+**Submitted:** 2026-12-26T03:40:36.387Z  
 
 ```java
 class Solution {
     public int fib(int n) {
         if (n==0) return 0;
         if (n==1) return 1;
-        // int a=0,b=1,c;
-        // for(int i=2;i<=n;i++){
-        //     c=a+b;
-        //     a=b;
-        //     b=c;
-        // }
-        // return b;
-        return fib(n-1) + fib(n-2);
+        int a=0,b=1,c;
+        for(int i=2;i<=n;i++){
+            c=a+b;
+            a=b;
+            b=c;
+        }
+        return b; //TC=O(n),SC=O(1)
+        // return fib(n-1) + fib(n-2); // o(2^n)
     }
 }
 ```
