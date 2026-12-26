@@ -17,7 +17,7 @@ Given `n`, calculate `F(n)`.
  
 
 Original
-Python3
+Java
  **Example 1:** 
 
 ```
@@ -53,24 +53,26 @@ Explanation: F(4) = F(3) + F(2) = 2 + 1 = 3.
 
 ## Solution
 
-**Language:** Python  
-**Runtime:** 47 ms (beats 65.13%)  
-**Memory:** 19 MB (beats 45.97%)  
-**Submitted:** 2026-12-26T03:36:34.653Z  
+**Language:** Java  
+**Runtime:** 10 ms (beats 24.32%)  
+**Memory:** 41.3 MB (beats 82.32%)  
+**Submitted:** 2026-12-26T03:37:57.131Z  
 
-```py
-class Solution:
-    def fib(self, n: int) -> int:
-        if n==0 : return 0
-        if n==1 : return 1
-
-        a,b=0,1
-        for i in range(2,n+1):
-            c=a+b
-            a=b
-            b=c
-        return b
-
+```java
+class Solution {
+    public int fib(int n) {
+        if (n==0) return 0;
+        if (n==1) return 1;
+        // int a=0,b=1,c;
+        // for(int i=2;i<=n;i++){
+        //     c=a+b;
+        //     a=b;
+        //     b=c;
+        // }
+        // return b;
+        return fib(n-1) + fib(n-2);
+    }
+}
 ```
 
 ---
