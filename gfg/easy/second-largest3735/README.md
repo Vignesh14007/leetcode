@@ -27,9 +27,9 @@ Explanation: The largest element of the array is 10 and the second largest eleme
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.95 s  
+**Runtime:** 0.91 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T04:15:09.975Z  
+**Submitted:** 2026-12-27T16:38:21.210Z  
 
 ```java
 class Solution {
