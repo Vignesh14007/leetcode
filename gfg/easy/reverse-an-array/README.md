@@ -26,9 +26,9 @@ Explanation: The array has only single element, hence the reversed array is same
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.83 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T04:35:05.996Z  
+**Submitted:** 2026-12-27T16:38:40.809Z  
 
 ```java
 class Solution {
