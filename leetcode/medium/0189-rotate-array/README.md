@@ -52,8 +52,8 @@ rotate 2 steps to the right: [3,99,-1,-100]
 
 **Language:** C  
 **Runtime:** 6 ms (beats 56.54%)  
-**Memory:** 195 MB (beats 26.28%)  
-**Submitted:** 2026-12-29T08:33:07.351Z  
+**Memory:** 194.9 MB (beats 49.35%)  
+**Submitted:** 2026-12-29T08:31:51.978Z  
 
 ```c
 
@@ -69,9 +69,9 @@ void reverse(int arr[], int s, int e) {
 void rotate(int* nums, int numsSize, int k) {
     k = k % numsSize;
 
-    reverse(nums, 0, numsSize -1);
-    reverse(nums, 0, k- 1);
-    reverse(nums, k, numsSize - 1);
+    reverse(nums, 0, numsSize - k - 1);
+    reverse(nums, numsSize - k, numsSize - 1);
+    reverse(nums, 0, numsSize - 1);
 }
 
 ```
