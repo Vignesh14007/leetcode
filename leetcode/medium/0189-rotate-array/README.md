@@ -51,29 +51,30 @@ rotate 2 steps to the right: [3,99,-1,-100]
 ## Solution
 
 **Language:** C  
-**Runtime:** 6 ms (beats 56.54%)  
-**Memory:** 194.9 MB (beats 49.35%)  
-**Submitted:** 2026-12-29T08:31:51.978Z  
+**Runtime:** 3 ms (beats 94.45%)  
+**Memory:** 194.8 MB (beats 71.94%)  
+**Submitted:** 2026-12-29T08:33:37.058Z  
 
 ```c
-
-void reverse(int arr[], int s, int e) {
-    while (s < e) {
-        int t = arr[s];
-        arr[s] = arr[e];
-        arr[e] = t;
-        s++;
-        e--;
+void reverse(int *a, int l, int r) {
+    while (l < r) {
+        int t = a[l];
+        a[l] = a[r];
+        a[r] = t;
+        l++;
+        r--;
     }
 }
+
 void rotate(int* nums, int numsSize, int k) {
+    if (numsSize == 0) return;
+
     k = k % numsSize;
 
-    reverse(nums, 0, numsSize - k - 1);
-    reverse(nums, numsSize - k, numsSize - 1);
     reverse(nums, 0, numsSize - 1);
+    reverse(nums, 0, k - 1);
+    reverse(nums, k, numsSize - 1);
 }
-
 ```
 
 ---
