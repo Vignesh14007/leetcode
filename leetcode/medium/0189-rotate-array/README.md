@@ -51,9 +51,9 @@ rotate 2 steps to the right: [3,99,-1,-100]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.4 MB  
-**Submitted:** 2026-12-29T08:18:33.528Z  
+**Runtime:** 5 ms (beats 98.82%)  
+**Memory:** 268.2 MB (beats 60.73%)  
+**Submitted:** 2026-12-29T08:18:40.997Z  
 
 ```java
 class Solution {
@@ -61,8 +61,8 @@ class Solution {
         int n=nums.length;
         k = k%n;
 
-        reverse(nums,0,k-1);
-        reverse(nums,k,n-1);
+        reverse(nums,0,n-k-1);
+        reverse(nums,n-k,n-1);
         reverse(nums,0,n-1);
 
     }
