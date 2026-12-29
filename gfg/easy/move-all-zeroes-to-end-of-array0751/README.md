@@ -27,9 +27,9 @@ Explanation: No change in array as there are all 0s.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1.74 s  
+**Runtime:** 1.8 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T04:26:48.975Z  
+**Submitted:** 2026-12-29T06:34:42.880Z  
 
 ```java
 class Solution {
