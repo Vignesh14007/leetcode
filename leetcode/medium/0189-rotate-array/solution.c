@@ -1,17 +1,19 @@
-
-void reverse(int arr[], int s, int e) {
-    while (s < e) {
-        int t = arr[s];
-        arr[s] = arr[e];
-        arr[e] = t;
-        s++;
-        e--;
+void reverse(int *a, int l, int r) {
+    while (l < r) {
+        int t = a[l];
+        a[l] = a[r];
+        a[r] = t;
+        l++;
+        r--;
     }
 }
+
 void rotate(int* nums, int numsSize, int k) {
+    if (numsSize == 0) return;
+
     k = k % numsSize;
 
-    reverse(nums, 0, numsSize - k - 1);
-    reverse(nums, numsSize - k, numsSize - 1);
     reverse(nums, 0, numsSize - 1);
+    reverse(nums, 0, k - 1);
+    reverse(nums, k, numsSize - 1);
 }
