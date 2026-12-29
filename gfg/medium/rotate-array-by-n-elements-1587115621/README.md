@@ -27,33 +27,29 @@ Explanation: when we rotate 9 times, we'll get [3, 9, 1, 7] as resultant array.
 
 ## Solution
 
-**Language:** Java  
-**Runtime:** 0.19 s  
+**Language:** C  
+**Runtime:** 0.05 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-16T16:13:13.735Z  
+**Submitted:** 2026-12-29T08:26:44.153Z  
 
-```java
-class Solution {
-    static void rotateArr(int arr[], int d) {
-        int n = arr.length;
-        d = d % n; 
-
-        reverse(arr, 0, d - 1);
-        reverse(arr, d, n - 1);
-        reverse(arr, 0, n - 1);
-    }
-
-    private static void reverse(int[] arr, int start, int end) {
-        while (start < end) {
-            int temp = arr[start];
-            arr[start] = arr[end];
-            arr[end] = temp;
-            start++;
-            end--;
-        }
+```c
+void rotateArr(int arr[], int n, int d) {
+    // code here
+    d=d%n;
+    
+    reverse(arr,0,d-1);
+    reverse(arr,d,n-1);
+    reverse(arr,0,n-1);
+}
+void reverse(int brr[],int s,int e){
+    while(s<e){
+        int t=brr[s];
+        brr[s]=brr[e];
+        brr[e]=t;
+        s++;
+        e--;
     }
 }
-
 ```
 
 ---
