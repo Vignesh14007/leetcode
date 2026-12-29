@@ -26,59 +26,28 @@ Explanation: The largest element of the array is 10 and the second largest eleme
 
 ## Solution
 
-**Language:** Java  
-**Runtime:** 0.91 s  
+**Language:** C  
+**Runtime:** 0.05 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-27T16:38:21.210Z  
+**Submitted:** 2026-12-29T06:25:36.619Z  
 
-```java
-class Solution {
-    public int getSecondLargest(int[] arr) {
-    //     int n = arr.length;
-    //     int max = arr[0];
-
-    //     for (int i = 0; i < n; i++) {
-    //         if (arr[i] > max) {
-    //             max = arr[i];
-    //         }
-    //     }
-
-    //     int[] brr = new int[n - 1];
-    //     int j = 0;
-
-    //     for (int i = 0; i < n; i++) {
-    //         if (arr[i] != max) {
-    //             brr[j] = arr[i];
-    //             j++;
-    //         }
-    //     }
-
-    //     if (j == 0) return -1;
-
-    //     int max2 = brr[0];
-
-    //     for (int i = 1; i < j; i++) {
-    //         if (brr[i] > max2) {
-    //             max2 = brr[i];
-    //         }
-    //     }
-
-    //     return max2;
-    // }
-    int large=-1;
-    int second =-1;
-    for(int i=0;i<arr.length;i++){
-        if(arr[i]>large){
-            second =large;
-            large = arr[i];
+```c
+int getSecondLargest(int *arr, int n) {
+    // code here
+    int l=-1;
+    int s=-1;
+    for(int i=0;i<n;i++){
+        if(arr[i]>l){
+            s=l;
+            l=arr[i];
+        }else if(arr[i]>s && arr[i]!=l){
+            s=arr[i];
         }
-        else if(arr[i] > second && arr[i]!=large){
-            second = arr[i];
-        }
+        
     }
-    return second;
-    }
+    return s;
 }
+
 ```
 
 ---
