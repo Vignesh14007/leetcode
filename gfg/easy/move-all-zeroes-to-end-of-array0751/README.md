@@ -26,28 +26,28 @@ Explanation: No change in array as there are all 0s.
 
 ## Solution
 
-**Language:** Java  
-**Runtime:** 1.8 s  
+**Language:** C  
+**Runtime:** 0.08 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-29T06:34:42.880Z  
+**Submitted:** 2026-12-29T06:42:53.598Z  
 
-```java
-class Solution {
-    void pushZerosToEnd(int[] arr) {
-        // code here
-        int c=0;
-        for(int i=0;i<arr.length;i++){
-            if(arr[i]!=0){
-                arr[c]=arr[i];
-                c++;
-            }
-        }
-        while(c<arr.length){
-            arr[c]=0;
+```c
+void pushZerosToEnd(int arr[], int n) {
+    // code here
+    int c=0;
+    for(int i=0;i<n;i++){
+        if(arr[i]!=0){
+            arr[c]=arr[i];
             c++;
         }
     }
+    while(c<n){
+        arr[c]=0;
+        c++;
+    }
 }
+
+
 ```
 
 ---
