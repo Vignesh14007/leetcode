@@ -25,24 +25,24 @@ Explanation: The array has only single element, hence the reversed array is same
 
 ## Solution
 
-**Language:** Java  
-**Runtime:** 0.83 s  
+**Language:** C  
+**Runtime:** 0.04 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-27T16:38:40.809Z  
+**Submitted:** 2026-12-29T06:45:10.489Z  
 
-```java
-class Solution {
-    public void reverseArray(int arr[]) {
-        // code here
-        int l=0,r=arr.length-1;
-        while(l<r){
-            int temp =arr[l];
-            arr[l]=arr[r];
-            arr[r]=temp;
-            l++;
-            r--;
-        }
+```c
+void reverseArray(int arr[], int n) {
+    // code here
+    int l=0;
+    int r=n-1;
+    while(l<r){
+        int t=arr[l];
+        arr[l]=arr[r];
+        arr[r]=t;
+        l++;
+        r--;
     }
+    
 }
 ```
 
