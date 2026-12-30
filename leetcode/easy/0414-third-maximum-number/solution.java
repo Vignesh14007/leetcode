@@ -18,7 +18,7 @@ class Solution {
                 t=s;
                 s=nums[i];
             }
-            else{
+            else if(nums[i]>t){
                 t=nums[i];
             }
 
