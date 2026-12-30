@@ -9,7 +9,7 @@ Given an array `nums` containing `n` distinct numbers in the range `[0, n]`, ret
  
 
 Original
-Java
+C
  **Example 1:** 
 
  **Input:** nums = [3,0,1]
@@ -62,20 +62,18 @@ Java
 
 ## Solution
 
-**Language:** Java  
+**Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 47.1 MB (beats 14.12%)  
-**Submitted:** 2026-12-20T18:45:46.771Z  
+**Memory:** 9.5 MB (beats 24.11%)  
+**Submitted:** 2026-12-30T12:10:25.040Z  
 
-```java
-class Solution {
-    public int missingNumber(int[] nums) {
-        int ans = nums.length;
-        for(int i=0;i<nums.length;i++){
-            ans ^= i^ nums[i];
-        }
-        return ans;
+```c
+int missingNumber(int* nums, int numsSize) {
+    int ans=numsSize;
+    for(int i=0;i<numsSize;i++){
+        ans ^= i^nums[i];
     }
+    return ans;
 }
 ```
 
