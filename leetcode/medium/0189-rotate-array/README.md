@@ -9,7 +9,7 @@ Given an integer array `nums`, rotate the array to the right by `k` steps, where
  
 
 Original
-C
+Java
  **Example 1:** 
 
 ```
@@ -50,30 +50,31 @@ rotate 2 steps to the right: [3,99,-1,-100]
 
 ## Solution
 
-**Language:** C  
-**Runtime:** 3 ms (beats 94.45%)  
-**Memory:** 194.8 MB (beats 71.94%)  
-**Submitted:** 2026-12-29T08:33:37.058Z  
+**Language:** Java  
+**Runtime:** 0 ms  
+**Memory:** 41.9 MB  
+**Submitted:** 2026-12-30T12:17:04.296Z  
 
-```c
-void reverse(int *a, int l, int r) {
-    while (l < r) {
-        int t = a[l];
-        a[l] = a[r];
-        a[r] = t;
-        l++;
-        r--;
+```java
+class Solution {
+    public void rotate(int[] nums, int k) {
+         int n=nums.length;
+         k=k%nums.length;
+
+         reverse(nums,0,n-k-1);
+         reverse(nums,k-n,n-1);
+         reverse(nums,0,n-1);
     }
-}
-
-void rotate(int* nums, int numsSize, int k) {
-    if (numsSize == 0) return;
-
-    k = k % numsSize;
-
-    reverse(nums, 0, numsSize - 1);
-    reverse(nums, 0, k - 1);
-    reverse(nums, k, numsSize - 1);
+    public static void reverse(int[] arr,int s,int e){
+        while(s<e){
+            int t=arr[s];
+            arr[s]=arr[e];
+            arr[e]=t;
+            s++;
+            e--;
+        }
+    }
+    
 }
 ```
 
