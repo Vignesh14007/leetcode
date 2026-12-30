@@ -62,9 +62,9 @@ The third distinct maximum is 1.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42 MB  
-**Submitted:** 2026-12-30T12:44:52.187Z  
+**Runtime:** 1 ms (beats 99.29%)  
+**Memory:** 44 MB (beats 90.64%)  
+**Submitted:** 2026-12-30T12:44:56.636Z  
 
 ```java
 class Solution {
@@ -87,7 +87,7 @@ class Solution {
                 t=s;
                 s=nums[i];
             }
-            else{
+            else if(nums[i]>t){
                 t=nums[i];
             }
 
