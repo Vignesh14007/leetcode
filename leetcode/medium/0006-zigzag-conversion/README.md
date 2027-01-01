@@ -66,9 +66,9 @@ Output: "A"
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 80.84%)  
-**Memory:** 46.4 MB (beats 25.70%)  
-**Submitted:** 2026-12-31T04:50:58.292Z  
+**Runtime:** 7 ms (beats 31.01%)  
+**Memory:** 46.2 MB (beats 33.13%)  
+**Submitted:** 2027-01-01T14:37:59.899Z  
 
 ```java
 class Solution {
