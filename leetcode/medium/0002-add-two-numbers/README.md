@@ -47,8 +47,8 @@ Output: [8,9,9,9,0,0,0,1]
 
 **Language:** Java  
 **Runtime:** 3 ms (beats 43.91%)  
-**Memory:** 46 MB (beats 36.01%)  
-**Submitted:** 2027-01-01T14:32:53.818Z  
+**Memory:** 46 MB (beats 55.00%)  
+**Submitted:** 2027-01-01T14:34:59.567Z  
 
 ```java
 class Solution {
