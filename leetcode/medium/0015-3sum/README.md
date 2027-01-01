@@ -54,9 +54,9 @@ Explanation: The only possible triplet sums up to 0.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 36 ms (beats 40.24%)  
-**Memory:** 58.5 MB (beats 79.96%)  
-**Submitted:** 2026-12-17T15:25:51.542Z  
+**Runtime:** 35 ms (beats 52.39%)  
+**Memory:** 53.3 MB (beats 99.32%)  
+**Submitted:** 2027-01-01T14:43:00.224Z  
 
 ```java
 class Solution {
